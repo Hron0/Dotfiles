@@ -5,6 +5,7 @@
 amneziavpn-bin
 dux-files-bin
 dux-search-bin
+nerd-fonts-jetbrains-mono
 
 ## DankShell
 Install DankShell via 
