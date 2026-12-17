@@ -107,9 +107,12 @@
       "enabled": true,
       "position": 0,
       "screenPreferences": [
-        "all"
+        {
+          "name": "DP-3",
+          "model": "DELL U2715H"
+        }
       ],
-      "showOnLastDisplay": true,
+      "showOnLastDisplay": false,
       "leftWidgets": [
         "launcherButton",
         "workspaceSwitcher",
@@ -149,7 +152,6 @@
         "systemTray",
         "clipboard",
         "notificationButton",
-        "battery",
         "controlCenterButton",
         {
           "id": "powerMenuButton",
@@ -158,7 +160,7 @@
       ],
       "spacing": 4,
       "innerPadding": 2,
-      "barInsetPadding": 1,
+      "barInsetPadding": 0,
       "barLengthPadding": 0,
       "barLengthMode": "full",
       "barLengthPercent": 80,
@@ -229,6 +231,175 @@
       "islandRouteWeather": "island",
       "islandRouteWallpaper": "island",
       "islandInteractionMode": "click"
+    },
+    {
+      "id": "bar1797482043852",
+      "name": "90deg Second",
+      "enabled": true,
+      "position": 0,
+      "screenPreferences": [
+        {
+          "name": "HDMI-A-1",
+          "model": "DELL U2312HM"
+        }
+      ],
+      "showOnLastDisplay": false,
+      "leftWidgets": [
+        "workspaceSwitcher",
+        {
+          "id": "focusedWindow",
+          "enabled": true,
+          "overflowPriority": -9,
+          "overflowMode": "section",
+          "focusedWindowSize": 0,
+          "focusedWindowCompactMode": true
+        }
+      ],
+      "centerWidgets": [
+        "weather",
+        {
+          "id": "clock",
+          "enabled": true,
+          "overflowMode": "section",
+          "clockCompactMode": false
+        },
+        {
+          "id": "music",
+          "enabled": true,
+          "overflowPriority": -5,
+          "mediaSize": 0
+        }
+      ],
+      "rightWidgets": [
+        {
+          "id": "dankPomodoroTimer",
+          "enabled": true
+        },
+        "systemTray",
+        "clipboard",
+        "notificationButton"
+      ],
+      "spacing": 4,
+      "innerPadding": 0,
+      "barInsetPadding": 1,
+      "barLengthPadding": 0,
+      "barLengthMode": "full",
+      "barLengthPercent": 80,
+      "bottomGap": 0,
+      "attachToScreenEdge": false,
+      "followInterfaceStyle": false,
+      "transparency": 0,
+      "surfaceColor": "custom",
+      "surfaceCustomColor": "#006750a4",
+      "widgetFollowInterfaceStyle": false,
+      "widgetTransparency": 1,
+      "squareCorners": false,
+      "noBackground": false,
+      "widgetStyle": "flat",
+      "maximizeWidgetIcons": false,
+      "maximizeWidgetText": false,
+      "widgetPadding": 8,
+      "batteryColorMode": "theme",
+      "gothCornersEnabled": false,
+      "gothCornerRadiusOverride": false,
+      "gothCornerRadiusValue": 12,
+      "borderEnabled": false,
+      "borderColor": "surfaceText",
+      "borderOpacity": 1,
+      "borderThickness": 1,
+      "widgetOutlineEnabled": false,
+      "widgetOutlineColor": "primary",
+      "widgetOutlineOpacity": 1,
+      "widgetOutlineThickness": 1,
+      "fontScale": 1.14,
+      "iconScale": 1.14,
+      "autoHide": false,
+      "autoHideStrict": false,
+      "autoHideDelay": 250,
+      "showOnWindowsOpen": false,
+      "openOnOverview": false,
+      "visible": true,
+      "popupGapsAuto": true,
+      "popupGapsManual": 4,
+      "maximizeDetection": true,
+      "useOverlayLayer": false,
+      "hideOnFullscreen": false,
+      "scrollEnabled": true,
+      "scrollXBehavior": "focusWindow",
+      "scrollYBehavior": "workspace",
+      "middleClickAction": "none",
+      "rightClickAction": "none",
+      "clickActionFollowMouse": false,
+      "shadowIntensity": 0,
+      "shadowOpacity": 60,
+      "shadowColorMode": "default",
+      "shadowCustomColor": "#000000",
+      "shadowDirectionMode": "inherit",
+      "shadowDirection": "top",
+      "clickThrough": false,
+      "hoverPopouts": false,
+      "hoverPopoutDelay": 150,
+      "islandNotch": true,
+      "islandFloating": false,
+      "islandPlacement": "edge",
+      "islandAlongOffset": 0,
+      "islandReserveThickness": 40,
+      "islandRouteLauncher": "follow",
+      "islandRouteDash": "island",
+      "islandRouteMedia": "island",
+      "islandRouteWeather": "island",
+      "islandRouteWallpaper": "island",
+      "islandInteractionMode": "click",
+      "hideOnLastDisplay": false,
+      "island": true,
+      "dot": false,
+      "islandCompactThickness": 36,
+      "islandHomeLayout": [
+        {
+          "id": "media",
+          "enabled": true
+        },
+        {
+          "id": "clock",
+          "enabled": true
+        },
+        {
+          "id": "notifications",
+          "enabled": true
+        },
+        {
+          "id": "privacy",
+          "enabled": true
+        },
+        {
+          "id": "workspaces",
+          "enabled": false
+        },
+        {
+          "id": "weather",
+          "enabled": false
+        },
+        {
+          "id": "status",
+          "enabled": false
+        },
+        {
+          "id": "volume",
+          "enabled": false
+        },
+        {
+          "id": "brightness",
+          "enabled": false
+        },
+        {
+          "id": "keyboardLayout",
+          "enabled": false
+        },
+        {
+          "id": "tray",
+          "enabled": false
+        }
+      ]
     }
   ],
   "builtInPluginSettings": {
@@ -655,24 +826,42 @@
   ],
   "desktopWidgetInstances": [
     {
-      "id": "dw_1794888330868_55l2cm8bg",
-      "widgetType": "hoshiCalendar",
-      "name": "Hoshi Calendar",
+      "id": "dw_1797485237030_pvp5lnqoo",
+      "widgetType": "miniDesktop",
+      "name": "Mini Desktop",
       "enabled": true,
       "config": {
         "displayPreferences": [
-          "all"
+          {
+            "name": "HDMI-A-1",
+            "model": "DELL U2312HM"
+          }
         ],
-        "desktopLayout": "stacked",
-        "refreshMinutes": 0,
-        "agendaDays": 5,
-        "showOnOverlay": false,
-        "clickThrough": false,
-        "syncPositionAcrossScreens": true
-      }
+        "iconSize": 45,
+        "backgroundOpacity": 40,
+        "sortBy": "manual"
+      },
+      "group": "dwg_1797485242345_rsyyyhj0j"
+    },
+    {
+      "id": "dw_1797485723005_l4x95lujv",
+      "widgetType": "mediaFrame",
+      "name": "Media Frame",
+      "enabled": true,
+      "config": {
+        "displayPreferences": [
+          {
+            "name": "DP-3",
+            "model": "DELL U2715H"
+          }
+        ],
+        "imagePath": "/home/hrono/Documents/Pics/давай_Заниматься_Хуйнёй.jpg",
+        "backgroundOpacity": 0
+      },
+      "group": "dwg_1797485242345_rsyyyhj0j"
     }
   ],
-  "calendarBackend": "auto",
+  "calendarBackend": "khal",
   "currentThemeName": "custom",
   "currentThemeCategory": "custom",
   "customThemeFile": "/home/hrono/.config/dms/themes/HronoTheme/theme.json",
@@ -723,5 +912,22 @@
   "floatingWindowTitleBars": true,
   "matugenSeedColor": "#3f51b5",
   "matugenContrast": 0,
-  "avatarRing": "secondary"
+  "avatarRing": "secondary",
+  "matugenTemplateAlacritty": false,
+  "displaySnapToEdge": false,
+  "connectedFrameBarStyleBackups": {},
+  "frameEnabled": false,
+  "showWeekNumber": false,
+  "mouseAccelSpeed": 0,
+  "desktopWidgetGroups": [
+    {
+      "id": "dwg_1797485242345_rsyyyhj0j",
+      "name": "left",
+      "collapsed": false
+    }
+  ],
+  "hostSurfaceColor": "default",
+  "m3ElevationIntensity": 39,
+  "m3ElevationOpacity": 6,
+  "m3ElevationColorMode": "default"
 }

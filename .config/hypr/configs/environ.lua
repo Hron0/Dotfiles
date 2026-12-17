@@ -48,18 +48,6 @@ hl.env("XCURSOR_THEME", "Bibata-Modern-Ice")
 
 hl.env("XDG_SESSION_TYPE", "wayland")
 
--- Setting nvidia as opengl provider
-
--- env = __GLX_VENDOR_LIBRARY_NAME, nvidia
-
--- env = VKD3D_FILTER_DEVICE_NAME, NVIDIA
-
--- env = VK_ICD_FILENAMES, /usr/share/vulkan/icd.d/nvidia_icd.json
-
--- GTK4 apps use discrete gpu, this fixes it
-
--- I've put the same into /etc/environment 
-
 hl.env("GSK_RENDERER", "opengl")
 
 -- Cache related variables

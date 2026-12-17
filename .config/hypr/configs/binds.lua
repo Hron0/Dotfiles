@@ -16,7 +16,7 @@ hl.bind(MOD .. " + SHIFT + RETURN", hl.dsp.exec_cmd("alacritty", { float = true 
 hl.bind(MOD .. " + X", hl.dsp.exec_cmd("dms ipc call lock lock"))
 -- hl.bind(MOD .. " + D", hl.dsp.exec_cmd("~/.config/rofi/bin/drun"))
 hl.bind(MOD .. " + SHIFT + F", hl.dsp.exec_cmd("firefox"))
-hl.bind(MOD .. " + SHIFT + N", hl.dsp.exec_cmd("nautilus"))
+hl.bind(MOD .. " + SHIFT + N", hl.dsp.exec_cmd("dfiles"))
 hl.bind(MOD .. " + SHIFT + V", hl.dsp.exec_cmd("pavucontrol"))
 hl.bind(MOD .. " + SHIFT + P", hl.dsp.exec_cmd('dms ipc call bar toggle name "Main Bar"'))
 -- hl.bind(MOD .. " + SHIFT + T", hl.dsp.exec_cmd("Telegram"))
@@ -83,8 +83,8 @@ hl.bind("CTRL + Print", hl.dsp.exec_cmd("~/.local/bin/toggle_recording"))
 hl.bind("CTRL + SHIFT + Print", hl.dsp.exec_cmd("~/.local/bin/toggle_recording --select"))
 
 -- Toggle window tags
-hl.bind(MOD .. " + 0", hl.dsp.window.tag({ tag = "bordered" }))
-hl.bind(MOD .. " + 9", hl.dsp.window.tag({ tag = "opaque" }))
+hl.bind(MOD .. " + ALT + 0", hl.dsp.window.tag({ tag = "bordered" }))
+hl.bind(MOD .. " + ALT + 9", hl.dsp.window.tag({ tag = "opaque" }))
 
 -- Move focus
 hl.bind(MOD .. " + left", hl.dsp.focus({ direction = "left" }))
@@ -105,7 +105,7 @@ hl.bind(MOD .. " + CTRL + SHIFT + up", hl.dsp.window.move({ direction = "up" }))
 hl.bind(MOD .. " + CTRL + SHIFT + down", hl.dsp.window.move({ direction = "down" }))
 
 -- Workspaces 1-7: focus, move silently, move and follow
-for i = 1, 7 do
+for i = 1, 9 do
     hl.bind(MOD .. " + " .. i, hl.dsp.focus({ workspace = i }))
     hl.bind(MOD .. " + SHIFT + " .. i, hl.dsp.window.move({ workspace = i, follow = false }))
     hl.bind(MOD .. " + CTRL + " .. i, hl.dsp.window.move({ workspace = i }))

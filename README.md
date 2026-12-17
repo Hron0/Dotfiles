@@ -1,8 +1,10 @@
 ## Pacman
-```sudo pacman -S alacritty btop firefox pavucontrol pamixer playerctl hyprland hyprpaper flameshot rofi nautilus swaync xdg-desktop-portal xdg-desktop-portal-hyprland grim slurp alsa-utils sof-firmware pipewire pipewire-pulse wireplumber```
+```sudo pacman -S alacritty btop firefox pavucontrol pamixer playerctl hyprland hyprpaper flameshot rofi nautilus swaync xdg-desktop-portal xdg-desktop-portal-hyprland grim slurp alsa-utils sof-firmware wl-clipboard```
 
 ## AUR
 amneziavpn-bin
+dux-files-bin
+dux-search-bin
 
 ## DankShell
 Install DankShell via 
@@ -39,6 +41,8 @@ systemctl --user start xdg-desktop-portal-hyprland
 ```aiignore
 sudo pacman -Rsn pulseaudio pulseaudio-alsa --noconfirm 2>/dev/null
 sudo pacman -S pipewire pipewire-audio pipewire-alsa pipewire-pulse wireplumber pavucontrol
+systemctl --user disable pipewire.service pipewire-pulse.service
+systemctl --user enable --force pipewire.socket pipewire-pulse.socket wireplumber.service
 
 ```
 

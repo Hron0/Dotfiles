@@ -7,9 +7,16 @@
 -- https://wiki.hyprland.org/Configuring/Configuring-Hyprland/
 
 hl.monitor({
-    output   = "eDP-1",
-    mode     = "1920x1080@60",
-    position = "1080x0",
+    output   = "DP-3",
+    mode     = "2560x1440@60",
+    position = "0x0",
+    scale    = 1.25,
+})
+
+hl.monitor({
+    output   = "HDMI-A-1",
+    mode     = "1080x1920@60",
+    position = "2560x0",
     scale    = 1,
 })
 
@@ -18,37 +25,55 @@ hl.monitor({
 hl.workspace_rule({
     workspace = 1,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
 })
 
 hl.workspace_rule({
     workspace = 2,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
 })
 
 hl.workspace_rule({
     workspace = 3,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
 })
 
 hl.workspace_rule({
     workspace = 4,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
 })
 
 hl.workspace_rule({
     workspace = 5,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
 })
 
 hl.workspace_rule({
     workspace = 6,
     persistent = true,
-    monitor = "eDP-1",
+    monitor = "DP-3",
+})
+
+hl.workspace_rule({
+    workspace = 7,
+    persistent = true,
+    monitor = "HDMI-A-1",
+})
+
+hl.workspace_rule({
+    workspace = 8,
+    persistent = true,
+    monitor = "HDMI-A-1",
+})
+
+hl.workspace_rule({
+    workspace = 9,
+    persistent = true,
+    monitor = "HDMI-A-1",
 })
 
 require("configs.environ")
@@ -60,3 +85,5 @@ require("configs.rules")
 require("dms.cursor")
 require("dms.binds")
 require("dms.binds-user")
+require("dms.outputs")
+require("dms.input")

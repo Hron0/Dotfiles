@@ -4,7 +4,7 @@
     --md-sys-color-surface-tint: #538afa;
     --md-sys-color-on-primary: #000000;
     --md-sys-color-primary-container: #ffffff;
-    --md-sys-color-on-primary-container: #140a18;
+    --md-sys-color-on-primary-container: #100a18;
     --md-sys-color-secondary: #9aa1a6;
     --md-sys-color-on-secondary: #000000;
     --md-sys-color-secondary-container: #181e25;
@@ -27,7 +27,7 @@
     --md-sys-color-outline-variant: #171a1d;
     --md-sys-color-shadow: #000000;
     --md-sys-color-scrim: #000000;
-    --md-sys-color-inverse-surface: #140a18;
+    --md-sys-color-inverse-surface: #100a18;
     --md-sys-color-inverse-on-surface: #f2f4f5;
     --md-sys-color-inverse-primary: #538afa;
     --md-sys-color-primary-fixed: #ffffff;
@@ -43,9 +43,9 @@
     --md-sys-color-tertiary-fixed-dim: #9aa1a6;
     --md-sys-color-on-tertiary-fixed-variant: #000000;
     --md-sys-color-surface-dim: #000713;
-    --md-sys-color-surface-bright: #140a18;
+    --md-sys-color-surface-bright: #100a18;
     --md-sys-color-surface-container-lowest: #000000;
-    --md-sys-color-surface-container-low: #140a18;
+    --md-sys-color-surface-container-low: #100a18;
     --md-sys-color-surface-container: #000000;
     --md-sys-color-surface-container-high: #000000;
     --md-sys-color-surface-container-highest: #000000;
@@ -75,7 +75,7 @@
     --md-sys-color-surface-tint: #538afa;
     --md-sys-color-on-primary: #000000;
     --md-sys-color-primary-container: #ffffff;
-    --md-sys-color-on-primary-container: #140a18;
+    --md-sys-color-on-primary-container: #100a18;
     --md-sys-color-secondary: #9aa1a6;
     --md-sys-color-on-secondary: #000000;
     --md-sys-color-secondary-container: #181e25;
@@ -90,7 +90,7 @@
     --md-sys-color-on-error-container: #f9dedc;
     --md-sys-color-background: #000000;
     --md-sys-color-on-background: #f2f4f5;
-    --md-sys-color-surface: #140a18;
+    --md-sys-color-surface: #100a18;
     --md-sys-color-on-surface: #f2f4f5;
     --md-sys-color-surface-variant: #171a1d;
     --md-sys-color-on-surface-variant: #d7dbde;
@@ -98,7 +98,7 @@
     --md-sys-color-outline-variant: #171a1d;
     --md-sys-color-shadow: #000000;
     --md-sys-color-scrim: #000000;
-    --md-sys-color-inverse-surface: #140a18;
+    --md-sys-color-inverse-surface: #100a18;
     --md-sys-color-inverse-on-surface: #f2f4f5;
     --md-sys-color-inverse-primary: #538afa;
     --md-sys-color-primary-fixed: #ffffff;
@@ -116,7 +116,7 @@
     --md-sys-color-surface-dim: #000000;
     --md-sys-color-surface-bright: #0d131b;
     --md-sys-color-surface-container-lowest: #000000;
-    --md-sys-color-surface-container-low: #140a18;
+    --md-sys-color-surface-container-low: #100a18;
     --md-sys-color-surface-container: #000713;
     --md-sys-color-surface-container-high: #181e25;
     --md-sys-color-surface-container-highest: #0d131b;

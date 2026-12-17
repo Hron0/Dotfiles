@@ -36,6 +36,15 @@ hl.window_rule({
   workspace = "special:magic"
 })
 
+hl.window_rule({
+  name = "clash-verge",
+  match = {
+    title = "Clash Verge"
+  },
+  float = true,
+  workspace = "special:magic"
+})
+
 -- Thunar
 
 hl.window_rule({

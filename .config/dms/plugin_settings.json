@@ -7,8 +7,8 @@
     "enabled": true,
     "sources": [
       {
-        "source": "/home/hrono/.local/share/khal/calendars/private/Personal.ics",
-        "name": "Personal"
+        "source": "Private",
+        "name": "/home/hrono/.local/share/khal/calendars/private"
       }
     ],
     "refreshMinutes": 126,
